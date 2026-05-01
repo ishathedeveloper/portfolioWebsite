@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS - Creative Digital Agency</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="logo-animation">
+                <span class="letter">N</span>
+                <span class="letter">E</span>
+                <span class="letter">X</span>
+                <span class="letter">U</span>
+                <span class="letter">S</span>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <p class="loading-text">Loading Experience...</p>
+        </div>
+        <div class="preloader-bg"></div>
+    </div>
+
+    <!-- Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2 class="logo-text">
+                    <span class="logo-n">N</span>
+                    <span class="logo-e">E</span>
+                    <span class="logo-x">X</span>
+                    <span class="logo-u">U</span>
+                    <span class="logo-s">S</span>
+                </h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link" data-text="Home">Home</a>
+                <a href="#about" class="nav-link" data-text="About">About</a>
+                <a href="#services" class="nav-link" data-text="Services">Services</a>
+                <a href="#portfolio" class="nav-link" data-text="Portfolio">Portfolio</a>
+                <a href="#contact" class="nav-link" data-text="Contact">Contact</a>
+            </div>
+            <div class="nav-cta">
+                <button class="cta-btn">
+                    <span>Let's Talk</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="particles"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content" data-aos="fade-up" data-aos-delay="300">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>Available for new projects</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">
+                        <span class="word">We</span>
+                        <span class="word">Create</span>
+                    </span>
+                    <span class="title-line">
+                        <span class="word gradient-text">Digital</span>
+                        <span class="word">Magic</span>
+                    </span>
+                    <span class="title-line">
+                        <span class="word">That</span>
+                        <span class="word">Converts</span>
+                    </span>
+                </h1>
+                <p class="hero-description" data-aos="fade-up" data-aos-delay="600">
+                    We design and develop exceptional digital experiences that captivate your audience, 
+                    drive engagement, and deliver measurable results for your business.
+                </p>
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="800">
+                    <button class="btn btn-primary">
+                        <span>View Our Work</span>
+                        <div class="btn-bg"></div>
+                    </button>
+                    <button class="btn btn-secondary">
+                        <span>Start Project</span>
+                        <i class="fas fa-play"></i>
+                    </button>
+                </div>
+                <div class="hero-stats" data-aos="fade-up" data-aos-delay="1000">
+                    <div class="stat">
+                        <h3 class="counter" data-target="250">0</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat">
+                        <h3 class="counter" data-target="98">0</h3>
+                        <p>Client Satisfaction</p>
+                    </div>
+                    <div class="stat">
+                        <h3 class="counter" data-target="50">0</h3>
+                        <p>Awards Won</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual" data-aos="fade-left" data-aos-delay="400">
+                <div class="visual-container">
+                    <div class="floating-card card-1">
+                        <div class="card-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Design</h3>
+                        <p>Creative Solutions</p>
+                        <div class="card-glow"></div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <div class="card-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Develop</h3>
+                        <p>Clean Code</p>
+                        <div class="card-glow"></div>
+                    </div>
+                    <div class="floating-card card-3">
+                        <div class="card-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>Launch</h3>
+                        <p>Go Live</p>
+                        <div class="card-glow"></div>
+                    </div>
+                    <div class="hero-shape shape-1"></div>
+                    <div class="hero-shape shape-2"></div>
+                    <div class="hero-shape shape-3"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-text">Scroll Down</div>
+            <div class="scroll-arrow">
+                <div class="arrow-line"></div>
+                <div class="arrow-head"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">About Us</span>
+                <h2 class="section-title">
+                    Crafting Digital Excellence 
+                    <span class="gradient-text">Since 2019</span>
+                </h2>
+                <p class="section-subtitle">
+                    We are a team of passionate designers and developers who believe in the power of great design to transform businesses.
+                </p>
+            </div>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <div class="text-block">
+                        <h3>Our Mission</h3>
+                        <p>To create digital experiences that not only look stunning but also drive real business results. We combine creativity with strategy to deliver solutions that exceed expectations.</p>
+                    </div>
+                    <div class="text-block">
+                        <h3>Our Approach</h3>
+                        <p>We believe in collaborative design thinking, user-centered development, and data-driven decisions. Every project is a partnership where your vision meets our expertise.</p>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <span>Creative Strategy</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <span>User Experience</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <span>Growth Focused</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <span>Quality Assured</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual" data-aos="fade-left">
+                    <div class="visual-grid">
+                        <div class="grid-item item-1">
+                            <div class="item-content">
+                                <i class="fas fa-award"></i>
+                                <h4>Award Winning</h4>
+                                <p>Recognized excellence</p>
+                            </div>
+                        </div>
+                        <div class="grid-item item-2">
+                            <div class="item-content">
+                                <i class="fas fa-globe"></i>
+                                <h4>Global Reach</h4>
+                                <p>Worldwide clients</p>
+                            </div>
+                        </div>
+                        <div class="grid-item item-3">
+                            <div class="item-content">
+                                <i class="fas fa-clock"></i>
+                                <h4>24/7 Support</h4>
+                                <p>Always available</p>
+                            </div>
+                        </div>
+                        <div class="grid-item item-4">
+                            <div class="item-content">
+                                <i class="fas fa-heart"></i>
+                                <h4>Passion Driven</h4>
+                                <p>Love what we do</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">What We Do</span>
+                <h2 class="section-title">
+                    Our <span class="gradient-text">Services</span>
+                </h2>
+                <p class="section-subtitle">
+                    From concept to launch, we provide end-to-end digital solutions that drive growth and success.
+                </p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-number">01</div>
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                        <div class="icon-bg"></div>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Creating intuitive and beautiful user interfaces that enhance user experience and drive engagement through thoughtful design principles.</p>
+                    <div class="service-features">
+                        <span>User Research</span>
+                        <span>Wireframing</span>
+                        <span>Prototyping</span>
+                    </div>
+                    <div class="service-hover">
+                        <button class="service-btn">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-number">02</div>
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                        <div class="icon-bg"></div>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Building fast, scalable, and secure websites using modern technologies and best practices for optimal performance.</p>
+                    <div class="service-features">
+                        <span>Frontend</span>
+                        <span>Backend</span>
+                        <span>Full Stack</span>
+                    </div>
+                    <div class="service-hover">
+                        <button class="service-btn">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-number">03</div>
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                        <div class="icon-bg"></div>
+                    </div>
+                    <h3>Mobile Apps</h3>
+                    <p>Developing native and cross-platform mobile applications that deliver exceptional user experiences on all devices.</p>
+                    <div class="service-features">
+                        <span>iOS</span>
+                        <span>Android</span>
+                        <span>React Native</span>
+                    </div>
+                    <div class="service-hover">
+                        <button class="service-btn">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-number">04</div>
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                        <div class="icon-bg"></div>
+                    </div>
+                    <h3>Digital Marketing</h3>
+                    <p>Boosting your online presence with strategic digital marketing campaigns, SEO optimization, and data-driven insights.</p>
+                    <div class="service-features">
+                        <span>SEO</span>
+                        <span>Social Media</span>
+                        <span>Analytics</span>
+                    </div>
+                    <div class="service-hover">
+                        <button class="service-btn">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-number">05</div>
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                        <div class="icon-bg"></div>
+                    </div>
+                    <h3>Brand Identity</h3>
+                    <p>Creating memorable brand identities that resonate with your target audience and establish a strong market presence.</p>
+                    <div class="service-features">
+                        <span>Logo Design</span>
+                        <span>Brand Guidelines</span>
+                        <span>Visual Identity</span>
+                    </div>
+                    <div class="service-hover">
+                        <button class="service-btn">Learn More</button>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="service-number">06</div>
+                    <div class="service-icon">
+                        <i class="fas fa-headset"></i>
+                        <div class="icon-bg"></div>
+                    </div>
+                    <h3>Support & Maintenance</h3>
+                    <p>Providing ongoing support and maintenance to ensure your digital assets continue to perform at their best.</p>
+                    <div class="service-features">
+                        <span>24/7 Support</span>
+                        <span>Updates</span>
+                        <span>Monitoring</span>
+                    </div>
+                    <div class="service-hover">
+                        <button class="service-btn">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Our Work</span>
+                <h2 class="section-title">
+                    Featured <span class="gradient-text">Projects</span>
+                </h2>
+                <p class="section-subtitle">
+                    Explore our latest projects and see how we've helped businesses achieve their digital goals.
+                </p>
+            </div>
+            
+            <div class="portfolio-filter" data-aos="fade-up" data-aos-delay="200">
+                <button class="filter-btn active" data-filter="all">
+                    <span>All Projects</span>
+                    <div class="btn-bg"></div>
+                </button>
+                <button class="filter-btn" data-filter="web">
+                    <span>Web Design</span>
+                    <div class="btn-bg"></div>
+                </button>
+                <button class="filter-btn" data-filter="mobile">
+                    <span>Mobile Apps</span>
+                    <div class="btn-bg"></div>
+                </button>
+                <button class="filter-btn" data-filter="branding">
+                    <span>Branding</span>
+                    <div class="btn-bg"></div>
+                </button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="web" data-aos="fade-up" data-aos-delay="100">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            <div class="project-preview">
+                                <div class="preview-header">
+                                    <div class="browser-dots">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+                                </div>
+                                <div class="preview-content">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <span class="project-category">E-commerce</span>
+                                <h3>Fashion Store Platform</h3>
+                                <p>Modern e-commerce solution with advanced filtering and seamless checkout experience.</p>
+                                <div class="project-tech">
+                                    <span>React</span>
+                                    <span>Node.js</span>
+                                    <span>MongoDB</span>
+                                </div>
+                                <button class="project-btn">
+                                    <span>View Project</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="mobile" data-aos="fade-up" data-aos-delay="200">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            <div class="project-preview mobile-preview">
+                                <div class="mobile-frame">
+                                    <div class="mobile-screen">
+                                        <i class="fas fa-dumbbell"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <span class="project-category">Health & Fitness</span>
+                                <h3>FitTracker Pro</h3>
+                                <p>Comprehensive fitness tracking app with workout plans and nutrition guidance.</p>
+                                <div class="project-tech">
+                                    <span>React Native</span>
+                                    <span>Firebase</span>
+                                    <span>Redux</span>
+                                </div>
+                                <button class="project-btn">
+                                    <span>View Project</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="branding" data-aos="fade-up" data-aos-delay="300">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            <div class="project-preview brand-preview">
+                                <div class="brand-elements">
+                                    <div class="logo-showcase">
+                                        <i class="fas fa-leaf"></i>
+                                    </div>
+                                    <div class="color-palette">
+                                        <div class="color-dot" style="background: #2ECC71;"></div>
+                                        <div class="color-dot" style="background: #27AE60;"></div>
+                                        <div class="color-dot" style="background: #1ABC9C;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <span class="project-category">Brand Identity</span>
+                                <h3>EcoGreen Solutions</h3>
+                                <p>Complete brand identity for sustainable technology company including logo and guidelines.</p>
+                                <div class="project-tech">
+                                    <span>Illustrator</span>
+                                    <span>Photoshop</span>
+                                    <span>Figma</span>
+                                </div>
+                                <button class="project-btn">
+                                    <span>View Project</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="web" data-aos="fade-up" data-aos-delay="400">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            <div class="project-preview">
+                                <div class="preview-header">
+                                    <div class="browser-dots">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+                                </div>
+                                <div class="preview-content">
+                                    <i class="fas fa-building"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <span class="project-category">Corporate</span>
+                                <h3>TechCorp Website</h3>
+                                <p>Professional corporate website with advanced animations and interactive elements.</p>
+                                <div class="project-tech">
+                                    <span>Vue.js</span>
+                                    <span>GSAP</span>
+                                    <span>Strapi</span>
+                                </div>
+                                <button class="project-btn">
+                                    <span>View Project</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="mobile" data-aos="fade-up" data-aos-delay="500">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            <div class="project-preview mobile-preview">
+                                <div class="mobile-frame">
+                                    <div class="mobile-screen">
+                                        <i class="fas fa-gamepad"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <span class="project-category">Gaming</span>
+                                <h3>Puzzle Master</h3>
+                                <p>Engaging puzzle game with multiplayer features and social integration.</p>
+                                <div class="project-tech">
+                                    <span>Unity</span>
+                                    <span>C#</span>
+                                    <span>Firebase</span>
+                                </div>
+                                <button class="project-btn">
+                                    <span>View Project</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="branding" data-aos="fade-up" data-aos-delay="600">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            <div class="project-preview brand-preview">
+                                <div class="brand-elements">
+                                    <div class="logo-showcase">
+                                        <i class="fas fa-utensils"></i>
+                                    </div>
+                                    <div class="color-palette">
+                                        <div class="color-dot" style="background: #E74C3C;"></div>
+                                        <div class="color-dot" style="background: #F39C12;"></div>
+                                        <div class="color-dot" style="background: #F1C40F;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <span class="project-category">Restaurant</span>
+                                <h3>Bistro Deluxe</h3>
+                                <p>Premium restaurant brand identity with elegant design and sophisticated color palette.</p>
+                                <div class="project-tech">
+                                    <span>Illustrator</span>
+                                    <span>InDesign</span>
+                                    <span>After Effects</span>
+                                </div>
+                                <button class="project-btn">
+                                    <span>View Project</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="portfolio-cta" data-aos="fade-up" data-aos-delay="700">
+                <button class="btn btn-outline">
+                    <span>View All Projects</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">
+                    Let's Create Something 
+                    <span class="gradient-text">Amazing</span>
+                </h2>
+                <p class="section-subtitle">
+                    Ready to start your next project? Let's discuss how we can help bring your vision to life.
+                </p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Visit Us</h3>
+                            <p>123 Creative Street<br>Design City, DC 12345</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Call Us</h3>
+                            <p>+1 (555) 123-4567<br>Mon - Fri, 9AM - 6PM</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Email Us</h3>
+                            <p>hello@nexusagency.com<br>We reply within 24 hours</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-section">
+                        <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link">
+                                <i class="fab fa-dribbble"></i>
+                                <span>Dribbble</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-behance"></i>
+                                <span>Behance</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-linkedin"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form" data-aos="fade-left">
+                    <form class="form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required>
+                                <div class="input-line"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required>
+                                <div class="input-line"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                                <div class="input-line"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="budget">Project Budget</label>
+                                <select id="budget" name="budget" required>
+                                    <option value="">Select Budget Range</option>
+                                    <option value="5k-10k">$5K - $10K</option>
+                                    <option value="10k-25k">$10K - $25K</option>
+                                    <option value="25k-50k">$25K - $50K</option>
+                                    <option value="50k+">$50K+</option>
+                                </select>
+                                <div class="input-line"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Needed</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="service" value="web-design">
+                                    <span class="checkmark"></span>
+                                    Web Design
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="service" value="mobile-app">
+                                    <span class="checkmark"></span>
+                                    Mobile App
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="service" value="branding">
+                                    <span class="checkmark"></span>
+                                    Branding
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="service" value="marketing">
+                                    <span class="checkmark"></span>
+                                    Digital Marketing
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Project Details</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+                            <div class="input-line"></div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary form-submit">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                            <div class="btn-bg"></div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main" data-aos="fade-up">
+                    <div class="footer-logo">
+                        <h2 class="logo-text">
+                            <span class="logo-n">N</span>
+                            <span class="logo-e">E</span>
+                            <span class="logo-x">X</span>
+                            <span class="logo-u">U</span>
+                            <span class="logo-s">S</span>
+                        </h2>
+                        <p>Creating digital experiences that inspire, engage, and convert. Let's build something amazing together.</p>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <div class="link-group">
+                            <h4>Services</h4>
+                            <ul>
+                                <li><a href="#">Web Design</a></li>
+                                <li><a href="#">Mobile Apps</a></li>
+                                <li><a href="#">Branding</a></li>
+                                <li><a href="#">Digital Marketing</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="link-group">
+                            <h4>Company</h4>
+                            <ul>
+                                <li><a href="#">About Us</a></li>
+                                <li><a href="#">Our Team</a></li>
+                                <li><a href="#">Careers</a></li>
+                                <li><a href="#">Blog</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="link-group">
+                            <h4>Support</h4>
+                            <ul>
+                                <li><a href="#">Help Center</a></li>
+                                <li><a href="#">Contact Us</a></li>
+                                <li><a href="#">Privacy Policy</a></li>
+                                <li><a href="#">Terms of Service</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-newsletter" data-aos="fade-up" data-aos-delay="200">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe to our newsletter for the latest updates and insights.</p>
+                    <form class="newsletter-form">
+                        <div class="newsletter-input">
+                            <input type="email" placeholder="Enter your email" required>
+                            <button type="submit">
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 NEXUS Digital Agency. All rights reserved.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-dribbble"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-behance"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
